@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Drum Machine</title>
+  <style>
+    body {
+      background: #282c34;
+      color: white;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    #drum-machine {
+      background: #444;
+      border-radius: 10px;
+      padding: 20px;
+      width: 400px;
+      text-align: center;
+      box-shadow: 0 0 10px #000;
+    }
+    #display {
+      height: 40px;
+      margin-bottom: 15px;
+      font-size: 1.2rem;
+      background: #222;
+      border-radius: 5px;
+      line-height: 40px;
+    }
+    .pad-container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+    .drum-pad {
+      background: #666;
+      border-radius: 5px;
+      padding: 20px 0;
+      font-size: 1.5rem;
+      cursor: pointer;
+      user-select: none;
+      box-shadow: 0 3px #444;
+      transition: background 0.2s;
+    }
+    .drum-pad:active {
+      background: #999;
+      box-shadow: 0 1px #222;
+      transform: translateY(2px);
+    }
+  </style>
+</head>
+<body>
+  <div id="drum-machine"></div>
+
+  <!-- React 17 and ReactDOM 17 CDN -->
+  <script crossorigin src="https://unpkg.com/react@17/umd/react.development.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@17/umd/react-dom.development.js"></script>
+
+  <!-- Babel for JSX parsing -->
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+  <!-- FCC Testing Script -->
+  <script src="https://cdn.freecodecamp.org/testable-projects-fcc/v1/bundle.js"></script>
+
+  <!-- Your React Code -->
+  <script type="text/babel" src="app.js"></script>
+</body>
+</html>
